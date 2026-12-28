@@ -2,7 +2,7 @@
 *Introducing HIP, POCP, and REP as a Foundational Layer for Agentic Governance*
 
 
-[![Author: Daniel T. Sasser II](https://img.shields.io/badge/Author-Daniel_T._Sasser_II-orange.svg)](https://dansasser.me)
+[![Author: Daniel T. Sasser II](https://img.shields.io/badge/Author-Daniel_T._Sasser_II-orange.svg)](https://dansasser.blog)
 
 ---
 
